@@ -3,11 +3,10 @@
 ## Naming Rules
 All EditorID's should get the prefix `MF_`.
 
-That way they are easy to filter inside the creation kit:
+That way they are easy to filter inside the creation kit:  
 ![How to filter in CK](https://lambda.sx/AEC.png)
 
-In special cases it's good to add a second prefix, that gives some info about the special usage:
-
+In special cases it's good to add a second prefix, that gives some info about the special usage:  
 Attachment point keyword: `MF_ap_`
 
 ## OMOD Priorities
