@@ -7,7 +7,7 @@ That way they are easy to filter inside the creation kit:
 ![How to filter in CK](https://lambda.sx/AEC.png)
 
 In special cases it's good to add a second prefix, that gives some info about the special usage:  
-attachment point keyword ➜ `MF_ap_`
+attach point keyword ➜ `MF_ap_`
 
 ## OMOD Priorities
 OMODs need proper priorities, so the effect of an OMOD with higher priority will overwrite one with lower priority.
