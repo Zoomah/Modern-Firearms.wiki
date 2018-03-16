@@ -2,6 +2,7 @@ Those Guidelines should be applied to Version 3.0 and following
 
 ## 1 Naming Rules
 All EditorID's should get the prefix `MF_`.
+
 That way they are easy to filter inside the creation kit:
 ![How to filter in CK](https://lambda.sx/BrG.png)
 
