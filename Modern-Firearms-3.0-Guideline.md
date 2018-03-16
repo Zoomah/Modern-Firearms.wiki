@@ -2,7 +2,8 @@ Those Guidelines should be applied to Version 3.0 and following
 
 ## 1 Naming Rules
 All EditorID's should get the prefix `MF_`.
-That way they are easy to filter inside the creation kit.
+That way they are easy to filter inside the creation kit:
+![How to filter in CK](https://lambda.sx/BrG.png)
 
 ## 2 OMOD Priorities
 OMODs need proper priorities, so the effect of an OMOD with higher priority will overwrite one with lower priority.
