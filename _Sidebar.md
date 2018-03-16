@@ -1,6 +1,6 @@
 - [[Home]]
 - [[FAQ]] 
-- [[Guideline]]
+- [[Developer Guideline|Guidline]]
   - [[Naming Rules|Guideline#naming-rules]]
   - [[OMOD Priorities|Guideline#omod-priorities]]
   - [[Formlists|Guideline#formlists]]
