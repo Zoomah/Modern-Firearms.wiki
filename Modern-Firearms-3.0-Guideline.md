@@ -1,4 +1,3 @@
-# Modern Firearms 3.0 Guideline
 Those Guidelines should be applied to Version 3.0 and following
 
 ## 1 Naming Rules
