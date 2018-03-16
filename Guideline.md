@@ -23,7 +23,7 @@ The following list shows how Priorities should be set:
  75 - Underbarrel Weapons
  90 - Underbarrel Ammotypes
 ──────────────────────────────
-100 - Legendariy Modifications 
+100 - Legendary Modifications 
       (we have to stay below)
 ```
 
