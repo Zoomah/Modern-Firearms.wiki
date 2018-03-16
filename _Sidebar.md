@@ -1,3 +1,3 @@
-[[Home]]
-[[FAQ]]
+[[Home]]  
+[[FAQ]]  
 [[Guideline]]
