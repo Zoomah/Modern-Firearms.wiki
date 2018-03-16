@@ -2,7 +2,6 @@
 - [[Home]]
 - [[FAQ]]
 
--------------------------
 ### Development
 - [[Developer Guideline|Guideline]]
   + [[Naming Rules|Guideline#naming-rules]]
