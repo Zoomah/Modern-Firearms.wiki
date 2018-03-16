@@ -1,4 +1,4 @@
-Those Guidelines should be applied to Version 3.0 and following
+**This Guideline should be applied to Version 3.0 and following**
 
 ## 1 Naming Rules
 All EditorID's should get the prefix `MF_`.
