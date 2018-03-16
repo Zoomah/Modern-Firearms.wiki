@@ -1,12 +1,15 @@
 ### Index
-- [[Home]]
-- [[FAQ]]
+[[Home]]
+
+[[FAQ]]
 
 
 ***
 ### Development
-- [[Developer Guideline|Guideline]]
-  - [[Naming Rules|Guideline#naming-rules]]
-  - [[OMOD Priorities|Guideline#omod-priorities]]
-  - [[Formlists|Guideline#formlists]]
-- [[CK HowTo]]
+[[Developer Guideline|Guideline]]
+
+- [[Naming Rules|Guideline#naming-rules]]
+- [[OMOD Priorities|Guideline#omod-priorities]]
+- [[Formlists|Guideline#formlists]]
+
+[[CK HowTo]]
