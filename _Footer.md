@@ -1,1 +1,1 @@
-Quickjump: [[Home]] - [[FAQ]]
+**Quickjump:** [[Home]] - [[FAQ]]
