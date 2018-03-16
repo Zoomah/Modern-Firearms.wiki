@@ -1,4 +1,4 @@
-### Index
+### Page Index
 - [[Home]]
 - [[FAQ]]
 
