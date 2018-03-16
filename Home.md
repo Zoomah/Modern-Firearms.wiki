@@ -1,1 +1,3 @@
-Welcome to the MF3Documentation wiki!
+Modern Firearms 3.0 Documentation and Guideline
+
+[[Guideline]]
