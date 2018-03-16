@@ -1,3 +1,4 @@
-[[Home]]  
-[[FAQ]]  
-[[Guideline]]
+- [[Home]]
+- [[FAQ]] 
+- [[Guideline]]
+- [[CK HowTo]]
