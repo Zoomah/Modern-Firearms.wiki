@@ -29,7 +29,7 @@ The following list shows how Priorities should be set:
     (we have to stay below)
 ```
 
-## Formlists
+## Scripts, Quests and Formlists
 Scripted parts will be configured by setting up Formlists, Keywords and Quest properties
 
 ### Toggle System
