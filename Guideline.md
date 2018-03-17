@@ -14,17 +14,17 @@ OMODs need proper priorities, so the effect of an OMOD with higher priority will
 
 The following list shows how Priorities should be set:
 ```
-  0 - mods not listed below
-──────────────────────────────
- 15 - Magazines
- 30 - Ammo Conversions
- 45 - Ammo Types
- 60 - Suppressors
- 75 - Underbarrel Weapons
- 90 - Underbarrel Ammotypes
-──────────────────────────────
-100 - Legendary Modifications 
-      (we have to stay below)
+  0 mods not listed below
+────────────────────────────
+ 15 Magazines
+ 30 Ammo Conversions
+ 45 Ammo Types
+ 60 Suppressors
+ 75 Underbarrel Weapons
+ 90 Underbarrel Ammotypes
+────────────────────────────
+100 Legendary Modifications 
+    (we have to stay below)
 ```
 
 ## Formlists
@@ -34,14 +34,14 @@ Scripted parts will be configured by setting up Formlists and/or Keywords
 There are several Formlists that are the base container for togglable OMODs. All will be build up like That:
 ```
 📜 MF_ToggleBase_Scopes
-──────────────────────────────
+────────────────────────────
 🔑 MF_Specific_Scope
 📜 MF_Toggle_Specific_Scope
 ```
 Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle
 ```
 📜 MF_Toggle_Specific_Scope
-──────────────────────────────
+────────────────────────────
 🔑 MF_Magnifier_On
 🔩 MF_Specific_Scope_Mag_On
 🔑 MF_Magnifier_Off
