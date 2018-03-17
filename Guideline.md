@@ -37,7 +37,7 @@ The Controller Quest has properties which contain lists of so called ModSets.
 ![Modset Editing](https://lambda.sx/gRC.png)
 
 These ModSets again contain three properties.
-> Image here
+![Modset Editing](https://lambda.sx/bGa.png)
 
 1. 🔤 **UI_Descriptor:** String, which describes the UI Setup ([[More Info|CK-HowTo#UI-Descriptor]])
 2. 🔑 **KW_Selector:** Keyword to recognize this modset
