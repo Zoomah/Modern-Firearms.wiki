@@ -39,7 +39,7 @@ The Controller Quest has properties which contain lists of so called ModSets.
 These ModSets again contain three properties.
 > Image here
 
-1. 🔤 **UI_Descriptor:** String, which describes the UI Setup
+1. 🔤 **UI_Descriptor:** String, which describes the UI Setup ([[More Info|CK-HowTo#UI-Descriptor]])
 2. 🔑 **KW_Selector:** Keyword to recognize this modset
 3. 📜 **FL_ModOptions:** The specific Toggle FormList
 
