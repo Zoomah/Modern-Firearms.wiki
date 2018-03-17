@@ -30,16 +30,18 @@ The following list shows how Priorities should be set:
 ```
 
 ## Formlists
-Scripted parts will be configured by setting up Formlists and/or Keywords
+Scripted parts will be configured by setting up Formlists, Keywords and Quest properties
 
 ### Toggle System
-There are several Formlists that are the base container for togglable OMODs. They are used on the first step of the weapon scan, to find out which togglable OMODs are used.
-```
-📜 MF_ToggleBase_Scopes
-────────────────────────────
-🔑 MF_Specific_Scope
-📜 MF_Toggle_Specific_Scope
-```
+The Controller Quest has properties which contain lists of so called ModSets.
+> Image here
+
+These ModSets again contain three properties.
+> Image here
+
+1. 🔤 **UI_Descriptor:** String, which describes the UI Setup
+2. 🔑 **KW_Selector:** Keyword to recognize this modset
+3. 📜 **FL_ModOptions:** The specific Toggle FormList
 
 Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle. They are used on the second step of the weapon scan, to find out in which state those Togglables are.
 ```
