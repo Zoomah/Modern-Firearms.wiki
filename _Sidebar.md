@@ -6,5 +6,5 @@
 - [[Developer Guideline|Guideline]]
   + [[Naming Rules|Guideline#naming-rules]]
   + [[OMOD Priorities|Guideline#omod-priorities]]
-  + [[Formlists|Guideline#formlists]]
+  + [[Scripts, Quests and Formlists|Guideline#scripts-quests-and-formlists]]
 - [[CK HowTo]]
