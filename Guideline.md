@@ -31,7 +31,24 @@ The following list shows how Priorities should be set:
 Scripted parts will be configured by setting up Formlists and/or Keywords
 
 ### Toggle System
-_soon_
+There are several Formlists that are the base container for togglable OMODs. All will be build up like That:
+```
+📜 MF_Scope_Toggles
+──────────────────────────────
+🔑 MF_Specific_Scope
+📜 MF_Specific_Scope
+```
+Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle
+```
+📜 MF_Specific_Scope
+──────────────────────────────
+🔑 MF_Magnifier_On
+🔩 MF_Specific_Scope_Mag_On
+🔑 MF_Magnifier_Off
+🔩 MF_Specific_Scope_Mag_Off
+```
+This way ANY Toggle can be set up by using only Formlists.
+
 
 ### LL Injections
 _soon_
