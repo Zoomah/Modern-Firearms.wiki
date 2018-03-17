@@ -31,14 +31,15 @@ The following list shows how Priorities should be set:
 Scripted parts will be configured by setting up Formlists and/or Keywords
 
 ### Toggle System
-There are several Formlists that are the base container for togglable OMODs. All will be build up like That:
+There are several Formlists that are the base container for togglable OMODs. They are used on the first step of the weapon scan, to find out which togglable OMODs are used.
 ```
 📜 MF_ToggleBase_Scopes
 ────────────────────────────
 🔑 MF_Specific_Scope
 📜 MF_Toggle_Specific_Scope
 ```
-Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle
+
+Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle. They are used on the second step of the weapon scan, to find out in which state those Togglables are.
 ```
 📜 MF_Toggle_Specific_Scope
 ────────────────────────────
