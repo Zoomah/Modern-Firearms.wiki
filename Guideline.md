@@ -12,7 +12,7 @@ attach point keyword ➜ `MF_ap_`
 ## OMOD Priorities
 OMODs need proper priorities, so the effect of an OMOD with higher priority will overwrite one with lower priority.
 
-Weapon (loud) ➜ Suppressor OMOD (quiet) ➜ Masterkey UBW (loud)
+Weapon (loud) ➜ Suppressor (quiet) ➜ Masterkey UBW (loud)
 
 The following list shows how Priorities should be set:
 ```
