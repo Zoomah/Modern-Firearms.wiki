@@ -29,14 +29,17 @@ The following list shows how Priorities should be set:
     (we have to stay below)
 ```
 
+To set those priorities open up the OMOD entry in CK  
+![OMOD Priority](https://lambda.sx/6Ug.png)
+
 ## Scripts, Quests and Formlists
 Scripted parts will be configured by setting up Formlists, Keywords and Quest properties
 
 ### Toggle System
-The Controller Quest has properties which contain lists of so called ModSets.
+The Controller Quest has properties which contain lists of so called ModSets.  
 ![Modset Editing](https://lambda.sx/gRC.png)
 
-These ModSets again contain three properties.
+These ModSets again contain three properties.  
 ![Modset Editing](https://lambda.sx/bGa.png)
 
 1. 🔤 **UI_Descriptor:** String, which describes the UI Setup ([[More Info|CK-HowTo#UI-Descriptor]])
