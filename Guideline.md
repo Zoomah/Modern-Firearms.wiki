@@ -33,14 +33,14 @@ Scripted parts will be configured by setting up Formlists and/or Keywords
 ### Toggle System
 There are several Formlists that are the base container for togglable OMODs. All will be build up like That:
 ```
-📜 MF_Scope_Toggles
+📜 MF_ToggleBase_Scopes
 ──────────────────────────────
 🔑 MF_Specific_Scope
-📜 MF_Specific_Scope
+📜 MF_Toggle_Specific_Scope
 ```
 Every Specific Toggle Formlist contains then Keywords and OMODs to control the specific Toggle
 ```
-📜 MF_Specific_Scope
+📜 MF_Toggle_Specific_Scope
 ──────────────────────────────
 🔑 MF_Magnifier_On
 🔩 MF_Specific_Scope_Mag_On
