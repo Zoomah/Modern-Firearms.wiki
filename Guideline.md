@@ -14,6 +14,9 @@ OMODs need proper priorities, so the effect of an OMOD with higher priority will
 
 Weapon (loud) ➜ Suppressor (quiet) ➜ Masterkey UBW (loud)
 
+To set those priorities open up the OMOD entry in CK  
+![OMOD Priority](https://lambda.sx/6Ug.png)
+
 The following list shows how Priorities should be set:
 ```
   0 mods not listed below
@@ -28,9 +31,6 @@ The following list shows how Priorities should be set:
 100 Legendary Modifications 
     (we have to stay below)
 ```
-
-To set those priorities open up the OMOD entry in CK  
-![OMOD Priority](https://lambda.sx/6Ug.png)
 
 ## Scripts, Quests and Formlists
 Scripted parts will be configured by setting up Formlists, Keywords and Quest properties
