@@ -34,7 +34,7 @@ Scripted parts will be configured by setting up Formlists, Keywords and Quest pr
 
 ### Toggle System
 The Controller Quest has properties which contain lists of so called ModSets.
-> Image here
+![Modset Editing](https://lambda.sx/gRC.png)
 
 These ModSets again contain three properties.
 > Image here
